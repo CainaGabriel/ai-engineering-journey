@@ -1,0 +1,11 @@
+name = input("What is your name? ")
+age = int(input("How old are you? "))
+goal = input("What is your professional goal? ")
+salary = float(input("What is your expected salary? "))
+
+print("\n--- Developer Profile ---")
+print(f"Name: {name}")
+print(f"Age: {age}")
+print(f"Career goal: {goal}")
+print(f"Age next year: {age + 1}")
+print(f"Expected annual salary: ${salary * 12:,.2f}")
